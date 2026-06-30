@@ -1,5 +1,5 @@
 # firstRepo
 my first repository
 <br>
-Author -> Anand
+Author -> Anand Kumar
 </br>
